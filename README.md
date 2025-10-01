@@ -1,2 +1,2 @@
-# brieafcase-check-balance
+# briefcase-check-balance
 Service for checking balance in pooling account
